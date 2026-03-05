@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Inter;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #6d2f16;
+    width: 100%;
+    height: 100px;
+
+}
+
+.logo-cafe {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    width: 200px;
+
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+}
+
+ul {
+    display: flex;
+    justify-content: row;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+}
+
+.caixa-li {
+    display: flex;
+    flex-direction: row;
+}
+
+.branco {
+    color: white;
+    font-size: 30px;
+}
+.bi {
+ color: white;
+ font-size: 30px;
+}
+.banner{
+    width: 1800px;
+    height: 700px;
+    background-image: url(assents/imagens/banner.jpeg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.section-banner{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.txt-baner1{
+    font-size: 80px;
+    font-weight: 400px;
+    color: #ffffff;
+}
+
+.txt-baner2{
+    font-size: 30px;
+    color: #ffffff;   
+    margin: 10px;
+    font-weight: 300;
+}
+.btn-banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e07600;
+    margin: 40px;
+    width: 140px;
+    height: 60px;
+    border-radius: 20px;
+}
+.btn-banner:hover{
+background-color: #ad5c00;
+}
+.btn-menu{
+    font-size: 20px;
+    color: #ffffff;
+}
+.produtos-titulos{
+display: flex;
+flex-direction: column;
+margin: 80px;
+align-items: center;
+justify-content: center;
+width: 750px;
+}
+.Nuestros-Productos{
+    font-size: 60px;
+    color: #6d2f16;
+}
+.subtitulo-caixa2{
+    font-size: 20px;
+    margin: 8px;
+    color: rgb(77, 74, 74)
+}
+.ttpp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.butoes-productos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.btn-produtos{
+    font-size: 20px;
+    width: 170px;
+    height: 55px;
+    border-radius: 20px;
+    background-color: #ffffff;
+}
+.btn-produtos-cafe{
+    font-size: 20px;
+    width: 140px;
+    height: 55px;
+    border-radius: 20px;
+    background-color: #e07600;
+    color: #ffffff;
+}
+.btn-produtos:hover{
+    background-color: #fffbeb;
+}
+.bi-cake{
+    color: black;
+}
+.bi-egg-fried{
+    color: black;
+}
+.txt-espresso{
+    font-size: 30px;
+    margin: 20px;
+}
+.txt-menor{
+    font-size: 20px;
+}
+.preco{
+    color: #e07600;
+    font-size: 30px;
+    margin: 20px;
+}
